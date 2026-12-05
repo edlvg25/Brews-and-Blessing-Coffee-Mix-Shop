@@ -29,3 +29,7 @@
 @media(max-width:900px){.pos-layout{grid-template-columns:1fr}.pos-order-panel{position:static;max-height:none}}
 
 .quick-orders-panel{margin-top:0}.quick-orders-panel .inline select{min-width:125px;border:1px solid var(--line);border-radius:6px;padding:6px 8px;background:#fff;font-size:12px}.quick-orders-panel .inline{flex-wrap:wrap}.quick-orders-panel table{min-width:760px}
+
+/* Collapsible quick order status */
+.quick-orders-panel{padding:0}.quick-orders-panel>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:14px 18px;user-select:none}.quick-orders-panel>summary::-webkit-details-marker{display:none}.quick-orders-panel .qo-title{font-size:15px;font-weight:700;color:var(--coffee2)}.quick-orders-panel .qo-hint{margin-left:auto;font-size:12px}.quick-orders-panel .qo-caret{font-size:16px;color:var(--coffee);transition:transform .2s}.quick-orders-panel[open] .qo-caret{transform:rotate(180deg)}.quick-orders-panel[open] .qo-hint{display:none}.quick-orders-panel[open]>summary{border-bottom:1px solid var(--line);margin-bottom:6px}.quick-orders-panel[open] .qo-caret{margin-left:auto}.quick-orders-panel .qo-body{padding:0 18px 14px}
+.history-filters{margin:6px 0 14px}
