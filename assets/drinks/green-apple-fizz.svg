@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img" aria-label="Green Apple Fizz">
+<defs><clipPath id="g"><path d="M100,44 L200,44 L188,170 Q150,178 112,170 Z"/></clipPath><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3efd6"/><stop offset="1" stop-color="#e3d3bf"/></linearGradient><linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient></defs>
+<rect width="300" height="200" fill="url(#bg)"/>
+<ellipse cx="150" cy="176" rx="68" ry="9" fill="#2a1b15" opacity=".16"/>
+<line x1="178" y1="150" x2="200" y2="16" stroke="#4f9a36" stroke-width="8" stroke-linecap="round"/><line x1="181" y1="150" x2="203" y2="16" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+<g clip-path="url(#g)">
+<rect x="90" y="44" width="120" height="130" fill="#fff" opacity=".55"/>
+<rect x="90" y="116.0" width="120" height="55.0" fill="#8fcf5a"/>
+<rect x="90" y="62.0" width="120" height="55.0" fill="#c4ea8a"/>
+<path d="M90,62.0 Q120,57.0 150,62.0 T210,62.0" fill="none" stroke="#c4ea8a" stroke-width="5" opacity=".7"/>
+<circle cx="152.8" cy="159.4" r="1.6" fill="#fff" opacity=".6"/>
+<circle cx="123.8" cy="138.7" r="3.2" fill="#fff" opacity=".6"/>
+<circle cx="158.2" cy="157.3" r="3.5" fill="#fff" opacity=".6"/>
+<circle cx="123.6" cy="80.8" r="2.5" fill="#fff" opacity=".6"/>
+<circle cx="172.3" cy="113.4" r="1.8" fill="#fff" opacity=".6"/>
+<circle cx="108.5" cy="96.1" r="2.6" fill="#fff" opacity=".6"/>
+<circle cx="124.3" cy="131.3" r="3.2" fill="#fff" opacity=".6"/>
+<circle cx="116.3" cy="119.2" r="2.7" fill="#fff" opacity=".6"/>
+<circle cx="164.9" cy="77.1" r="2.0" fill="#fff" opacity=".6"/>
+<circle cx="108.9" cy="83.1" r="2.0" fill="#fff" opacity=".6"/>
+<circle cx="157.3" cy="131.5" r="3.4" fill="#fff" opacity=".6"/>
+<circle cx="142.8" cy="132.2" r="3.0" fill="#fff" opacity=".6"/>
+<circle cx="110.2" cy="120.9" r="3.7" fill="#fff" opacity=".6"/>
+<circle cx="180.5" cy="133.6" r="3.9" fill="#fff" opacity=".6"/>
+<circle cx="171.4" cy="159.0" r="2.7" fill="#fff" opacity=".6"/>
+<circle cx="194.5" cy="95.5" r="4.0" fill="#fff" opacity=".6"/>
+<circle cx="147.8" cy="144.8" r="2.6" fill="#fff" opacity=".6"/>
+<circle cx="133.4" cy="98.6" r="1.7" fill="#fff" opacity=".6"/>
+<circle cx="190.6" cy="117.2" r="2.8" fill="#fff" opacity=".6"/>
+<circle cx="178.2" cy="140.5" r="2.8" fill="#fff" opacity=".6"/>
+<circle cx="141.3" cy="74.5" r="2.8" fill="#fff" opacity=".6"/>
+<circle cx="107.8" cy="146.2" r="3.5" fill="#fff" opacity=".6"/>
+<circle cx="163.5" cy="116.8" r="2.0" fill="#fff" opacity=".6"/>
+<circle cx="168.4" cy="140.9" r="3.5" fill="#fff" opacity=".6"/>
+<circle cx="119.1" cy="155.1" r="3.2" fill="#fff" opacity=".6"/>
+<circle cx="182.6" cy="130.1" r="2.2" fill="#fff" opacity=".6"/>
+</g>
+<path d="M100,44 L200,44 L188,170 Q150,178 112,170 Z" fill="url(#shine)" stroke="#8a7667" stroke-opacity=".55" stroke-width="2.2"/>
+<rect x="96" y="40" width="108" height="7" rx="3.5" fill="#fff" stroke="#8a7667" stroke-opacity=".5"/>
+<circle cx="206" cy="50" r="15" fill="#9ed35a" stroke="#6aa53a" stroke-width="3"/><circle cx="206" cy="50" r="9" fill="#e9f6c9"/><g stroke="#9ed35a" stroke-width="2"><line x1="206" y1="42" x2="206" y2="58"/><line x1="198" y1="50" x2="214" y2="50"/></g>
+</svg>

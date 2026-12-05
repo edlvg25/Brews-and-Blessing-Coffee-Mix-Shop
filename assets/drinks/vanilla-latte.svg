@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img" aria-label="Vanilla Latte">
+<defs><clipPath id="g"><path d="M100,44 L200,44 L188,170 Q150,178 112,170 Z"/></clipPath><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5ead6"/><stop offset="1" stop-color="#e3d3bf"/></linearGradient><linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient></defs>
+<rect width="300" height="200" fill="url(#bg)"/>
+<ellipse cx="150" cy="176" rx="68" ry="9" fill="#2a1b15" opacity=".16"/>
+<line x1="172" y1="150" x2="194" y2="16" stroke="#b5833a" stroke-width="8" stroke-linecap="round"/><line x1="175" y1="150" x2="197" y2="16" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+<g clip-path="url(#g)">
+<rect x="90" y="44" width="120" height="130" fill="#fff" opacity=".55"/>
+<rect x="90" y="120.0" width="120" height="51.0" fill="#e8d3ae"/>
+<rect x="90" y="70.0" width="120" height="51.0" fill="#9a6a3e"/>
+<path d="M90,70.0 Q120,65.0 150,70.0 T210,70.0" fill="none" stroke="#9a6a3e" stroke-width="5" opacity=".7"/>
+<rect x="90" y="60" width="120" height="14" fill="#faf3e6"/>
+<rect x="145.5" y="122.8" width="24.7" height="24.7" rx="5" fill="#fff" opacity=".34" stroke="#fff" stroke-opacity=".6" transform="rotate(5 157.8 135.2)"/>
+<rect x="152.7" y="112.2" width="26.0" height="26.0" rx="5" fill="#fff" opacity=".34" stroke="#fff" stroke-opacity=".6" transform="rotate(14 165.7 125.2)"/>
+<rect x="172.1" y="104.2" width="20.3" height="20.3" rx="5" fill="#fff" opacity=".34" stroke="#fff" stroke-opacity=".6" transform="rotate(-5 182.3 114.4)"/>
+<rect x="120.1" y="89.0" width="25.2" height="25.2" rx="5" fill="#fff" opacity=".34" stroke="#fff" stroke-opacity=".6" transform="rotate(-1 132.7 101.5)"/>
+</g>
+<path d="M100,44 L200,44 L188,170 Q150,178 112,170 Z" fill="url(#shine)" stroke="#8a7667" stroke-opacity=".55" stroke-width="2.2"/>
+<rect x="96" y="40" width="108" height="7" rx="3.5" fill="#fff" stroke="#8a7667" stroke-opacity=".5"/>
+<g transform="translate(212,168) rotate(-30)"><rect x="-22" y="-4" width="44" height="8" rx="4" fill="#3a2418"/></g><circle cx="90" cy="172" r="7" fill="#f6ecd6" stroke="#cdb98e" stroke-width="2.5"/>
+</svg>

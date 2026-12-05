@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img" aria-label="Caramel Macchiato">
+<defs><clipPath id="g"><path d="M100,44 L200,44 L188,170 Q150,178 112,170 Z"/></clipPath><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e6d2"/><stop offset="1" stop-color="#e3d3bf"/></linearGradient><linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient></defs>
+<rect width="300" height="200" fill="url(#bg)"/>
+<ellipse cx="150" cy="176" rx="68" ry="9" fill="#2a1b15" opacity=".16"/>
+<line x1="178" y1="150" x2="200" y2="16" stroke="#b5833a" stroke-width="8" stroke-linecap="round"/><line x1="181" y1="150" x2="203" y2="16" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+<g clip-path="url(#g)">
+<rect x="90" y="44" width="120" height="130" fill="#fff" opacity=".55"/>
+<rect x="90" y="120.0" width="120" height="51.0" fill="#f1e2c8"/>
+<rect x="90" y="70.0" width="120" height="51.0" fill="#a8723d"/>
+<path d="M90,70.0 Q120,65.0 150,70.0 T210,70.0" fill="none" stroke="#a8723d" stroke-width="5" opacity=".7"/>
+<rect x="90" y="60" width="120" height="14" fill="#f6ecda"/>
+<rect x="128.4" y="94.5" width="22.6" height="22.6" rx="5" fill="#fff" opacity=".34" stroke="#fff" stroke-opacity=".6" transform="rotate(11 139.7 105.8)"/>
+<rect x="119.6" y="111.6" width="20.5" height="20.5" rx="5" fill="#fff" opacity=".34" stroke="#fff" stroke-opacity=".6" transform="rotate(6 129.8 121.8)"/>
+<rect x="170.3" y="91.2" width="22.0" height="22.0" rx="5" fill="#fff" opacity=".34" stroke="#fff" stroke-opacity=".6" transform="rotate(10 181.3 102.2)"/>
+<rect x="168.9" y="116.3" width="22.9" height="22.9" rx="5" fill="#fff" opacity=".34" stroke="#fff" stroke-opacity=".6" transform="rotate(3 180.4 127.8)"/>
+<path d="M104,64 q8,26 16,2 q6,34 14,4 q8,22 16,0 q8,30 16,2 q8,18 16,-2 q8,26 14,0" fill="none" stroke="#c07a2c" stroke-width="5" stroke-linecap="round" opacity=".95"/>
+</g>
+<path d="M100,44 L200,44 L188,170 Q150,178 112,170 Z" fill="url(#shine)" stroke="#8a7667" stroke-opacity=".55" stroke-width="2.2"/>
+<rect x="96" y="40" width="108" height="7" rx="3.5" fill="#fff" stroke="#8a7667" stroke-opacity=".5"/>
+</svg>

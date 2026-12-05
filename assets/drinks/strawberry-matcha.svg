@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img" aria-label="Strawberry Matcha">
+<defs><clipPath id="g"><path d="M100,44 L200,44 L188,170 Q150,178 112,170 Z"/></clipPath><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ecead6"/><stop offset="1" stop-color="#e3d3bf"/></linearGradient><linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient></defs>
+<rect width="300" height="200" fill="url(#bg)"/>
+<ellipse cx="150" cy="176" rx="68" ry="9" fill="#2a1b15" opacity=".16"/>
+<line x1="172" y1="150" x2="194" y2="16" stroke="#3c6b50" stroke-width="8" stroke-linecap="round"/><line x1="175" y1="150" x2="197" y2="16" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+<g clip-path="url(#g)">
+<rect x="90" y="44" width="120" height="130" fill="#fff" opacity=".55"/>
+<rect x="90" y="134.0" width="120" height="37.0" fill="#ee8f9b"/>
+<rect x="90" y="98.0" width="120" height="37.0" fill="#f1f2e3"/>
+<path d="M90,98.0 Q120,93.0 150,98.0 T210,98.0" fill="none" stroke="#f1f2e3" stroke-width="5" opacity=".7"/>
+<rect x="90" y="62.0" width="120" height="37.0" fill="#8fb169"/>
+<path d="M90,62.0 Q120,57.0 150,62.0 T210,62.0" fill="none" stroke="#8fb169" stroke-width="5" opacity=".7"/>
+<rect x="173.2" y="106.7" width="21.5" height="21.5" rx="5" fill="#fff" opacity=".34" stroke="#fff" stroke-opacity=".6" transform="rotate(1 184.0 117.4)"/>
+<rect x="169.3" y="130.6" width="25.2" height="25.2" rx="5" fill="#fff" opacity=".34" stroke="#fff" stroke-opacity=".6" transform="rotate(-4 181.9 143.1)"/>
+<rect x="117.3" y="123.9" width="25.5" height="25.5" rx="5" fill="#fff" opacity=".34" stroke="#fff" stroke-opacity=".6" transform="rotate(-12 130.0 136.6)"/>
+<rect x="164.7" y="109.9" width="22.2" height="22.2" rx="5" fill="#fff" opacity=".34" stroke="#fff" stroke-opacity=".6" transform="rotate(-18 175.8 121.1)"/>
+</g>
+<circle cx="116.9" cy="64.7" r="1.7" fill="#5f8f3b"/>
+<circle cx="133.9" cy="61.1" r="1.7" fill="#5f8f3b"/>
+<circle cx="122.1" cy="65.7" r="1.7" fill="#5f8f3b"/>
+<circle cx="154.7" cy="65.4" r="1.7" fill="#5f8f3b"/>
+<circle cx="139.5" cy="65.8" r="1.7" fill="#5f8f3b"/>
+<circle cx="147.5" cy="59.5" r="1.7" fill="#5f8f3b"/>
+<circle cx="120.4" cy="63.2" r="1.7" fill="#5f8f3b"/>
+<circle cx="171.0" cy="63.6" r="1.7" fill="#5f8f3b"/>
+<circle cx="106.9" cy="58.5" r="1.7" fill="#5f8f3b"/>
+<circle cx="193.1" cy="64.8" r="1.7" fill="#5f8f3b"/>
+<circle cx="146.4" cy="60.7" r="1.7" fill="#5f8f3b"/>
+<circle cx="172.6" cy="64.4" r="1.7" fill="#5f8f3b"/>
+<circle cx="183.4" cy="62.5" r="1.7" fill="#5f8f3b"/>
+<circle cx="134.3" cy="63.4" r="1.7" fill="#5f8f3b"/>
+<circle cx="130.7" cy="62.8" r="1.7" fill="#5f8f3b"/>
+<circle cx="113.0" cy="62.7" r="1.7" fill="#5f8f3b"/>
+<circle cx="172.7" cy="65.0" r="1.7" fill="#5f8f3b"/>
+<circle cx="184.3" cy="65.5" r="1.7" fill="#5f8f3b"/>
+<circle cx="171.0" cy="61.4" r="1.7" fill="#5f8f3b"/>
+<circle cx="106.6" cy="61.3" r="1.7" fill="#5f8f3b"/>
+<circle cx="171.9" cy="60.4" r="1.7" fill="#5f8f3b"/>
+<circle cx="173.5" cy="60.0" r="1.7" fill="#5f8f3b"/>
+<circle cx="141.9" cy="64.3" r="1.7" fill="#5f8f3b"/>
+<circle cx="130.5" cy="58.4" r="1.7" fill="#5f8f3b"/>
+<circle cx="146.9" cy="60.2" r="1.7" fill="#5f8f3b"/>
+<circle cx="115.5" cy="65.3" r="1.7" fill="#5f8f3b"/>
+<path d="M100,44 L200,44 L188,170 Q150,178 112,170 Z" fill="url(#shine)" stroke="#8a7667" stroke-opacity=".55" stroke-width="2.2"/>
+<rect x="96" y="40" width="108" height="7" rx="3.5" fill="#fff" stroke="#8a7667" stroke-opacity=".5"/>
+<g transform="translate(208,44) scale(1.1)"><path d="M0,-12 C14,-12 16,4 0,16 C-16,4 -14,-12 0,-12Z" fill="#e0344f"/><path d="M-7,-12 L0,-18 L7,-12 L0,-9Z" fill="#3c8a45"/><g fill="#fbe3a0"><circle cx="-4" cy="-3" r="1"/><circle cx="4" cy="-2" r="1"/><circle cx="0" cy="5" r="1"/></g></g>
+<g transform="translate(92,170) scale(0.9)"><path d="M0,-12 C14,-12 16,4 0,16 C-16,4 -14,-12 0,-12Z" fill="#e0344f"/><path d="M-7,-12 L0,-18 L7,-12 L0,-9Z" fill="#3c8a45"/><g fill="#fbe3a0"><circle cx="-4" cy="-3" r="1"/><circle cx="4" cy="-2" r="1"/><circle cx="0" cy="5" r="1"/></g></g>
+</svg>
