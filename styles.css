@@ -116,3 +116,26 @@ tbody tr:hover td{background:#fbf8f3}
 @media(max-width:900px){.login-wrap{display:block}.login-brand{padding:40px 24px}.login-card{margin:24px auto;padding:28px}.main{padding:22px 16px}}
 @media(max-width:650px){.nav a.active::before{display:none}.sidebar{background:var(--espresso2)}.page-head h1{font-size:26px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Sales overview insights */
+#sales-overview .tab{font:inherit;font-weight:600;cursor:pointer}
+.ov-insights{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+.ov-insights h3{font-size:18px;margin:0 0 10px;color:var(--espresso)}
+.ov-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.ov-card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fcfaf6;border-left:4px solid var(--brass)}
+.ov-card.ov-high{border-left-color:var(--green)}.ov-card.ov-low{border-left-color:#c4685f}
+.ov-card-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:4px}
+.ov-card-head b{font-family:var(--serif);font-size:22px;font-variant-numeric:tabular-nums}
+.ov-card ul{margin:10px 0 0;padding-left:20px;line-height:1.5}.ov-card li{margin:4px 0}
+.sales-chart svg g:focus-visible{outline:none}.sales-chart svg g:focus-visible rect:last-of-type,.sales-chart svg g:focus-visible circle:last-of-type{stroke:#2a1b15;stroke-width:3}
+
+/* Tagline and welcome */
+.login-brand .tagline{font-family:var(--serif);font-style:italic;font-size:22px;color:#e3c48f;margin:6px 0 18px}
+.welcome-overlay{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:20px;background:#2a1b15d9;animation:wfade .35s ease both}
+.welcome-overlay.leaving{opacity:0;transition:opacity .3s}
+.welcome-card{background:var(--paper);border-radius:20px;padding:40px 48px;text-align:center;max-width:440px;width:100%;box-shadow:0 30px 90px #0006;border-top:5px solid var(--brass);animation:wrise .45s ease both}
+.welcome-card img{width:112px;height:112px;border-radius:50%;object-fit:cover;border:4px solid var(--brass);margin-bottom:14px}
+.welcome-card h2{font-size:32px;margin:0 0 6px;color:var(--espresso)}
+.welcome-sub{margin:0;color:var(--muted)}
+.welcome-tag{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--coffee);margin:14px 0 22px}
+@keyframes wfade{from{opacity:0}to{opacity:1}}@keyframes wrise{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
